@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795543339278,
+  "lastUpdate": 1795543352411,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -748109,150 +748109,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "kmontrose@microsoft.com",
-            "name": "kevin-montrose",
-            "username": "kevin-montrose"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "6f39d29e515f384b2eb51eca3eb93d3f6f552631",
-          "message": "bump version to 2.2.6 (#2352)",
-          "timestamp": "2026-11-04T12:55:24-05:00",
-          "tree_id": "6b86c721d03eea10ae6c0c83380c2c612f7bb01a",
-          "url": "https://github.com/microsoft/garnet/commit/6f39d29e515f384b2eb51eca3eb93d3f6f552631"
-        },
-        "date": 1793815506794,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Lua.LuaScripts.Script1(Params: Managed,Limit)",
-            "value": 157.8270794868469,
-            "unit": "ns",
-            "range": "± 0.35688022401240627"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScripts.Script2(Params: Managed,Limit)",
-            "value": 198.59335850079853,
-            "unit": "ns",
-            "range": "± 0.6027617939326813"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScripts.Script3(Params: Managed,Limit)",
-            "value": 309.7581481615702,
-            "unit": "ns",
-            "range": "± 0.48263476676907496"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScripts.Script4(Params: Managed,Limit)",
-            "value": 368.87307269232616,
-            "unit": "ns",
-            "range": "± 0.5769061083751128"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScripts.Script1(Params: Managed,None)",
-            "value": 155.9086879321507,
-            "unit": "ns",
-            "range": "± 0.11746797482249521"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScripts.Script2(Params: Managed,None)",
-            "value": 198.34739873959467,
-            "unit": "ns",
-            "range": "± 0.3985102639596517"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScripts.Script3(Params: Managed,None)",
-            "value": 322.7665891647339,
-            "unit": "ns",
-            "range": "± 0.8198338911375826"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScripts.Script4(Params: Managed,None)",
-            "value": 332.3817702929179,
-            "unit": "ns",
-            "range": "± 1.042146318036082"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScripts.Script1(Params: Native,None)",
-            "value": 156.49931438763937,
-            "unit": "ns",
-            "range": "± 0.3601437860790656"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScripts.Script2(Params: Native,None)",
-            "value": 183.2393101453781,
-            "unit": "ns",
-            "range": "± 0.2694779205189141"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScripts.Script3(Params: Native,None)",
-            "value": 315.9701227506002,
-            "unit": "ns",
-            "range": "± 1.3419770262745156"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScripts.Script4(Params: Native,None)",
-            "value": 350.700022147252,
-            "unit": "ns",
-            "range": "± 0.17912825589692175"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScripts.Script1(Params: Tracked,Limit)",
-            "value": 149.44256007671356,
-            "unit": "ns",
-            "range": "± 0.22475231692632602"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScripts.Script2(Params: Tracked,Limit)",
-            "value": 193.0187554359436,
-            "unit": "ns",
-            "range": "± 0.29796824924480225"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScripts.Script3(Params: Tracked,Limit)",
-            "value": 314.22138489209686,
-            "unit": "ns",
-            "range": "± 0.5424088686977375"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScripts.Script4(Params: Tracked,Limit)",
-            "value": 350.9826674461365,
-            "unit": "ns",
-            "range": "± 1.1231049430292863"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScripts.Script1(Params: Tracked,None)",
-            "value": 151.58432799975077,
-            "unit": "ns",
-            "range": "± 0.3089540177469061"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScripts.Script2(Params: Tracked,None)",
-            "value": 185.99424244676317,
-            "unit": "ns",
-            "range": "± 0.34081602816705214"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScripts.Script3(Params: Tracked,None)",
-            "value": 312.83600633484974,
-            "unit": "ns",
-            "range": "± 0.47114396185295404"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaScripts.Script4(Params: Tracked,None)",
-            "value": 349.2275925049415,
-            "unit": "ns",
-            "range": "± 0.6369301561554261"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "49699333+dependabot[bot]@users.noreply.github.com",
             "name": "dependabot[bot]",
             "username": "dependabot[bot]"
@@ -755303,6 +755159,150 @@ window.BENCHMARK_DATA = {
             "value": 346.6093610250033,
             "unit": "ns",
             "range": "± 0.46761796375401854"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "42580fc77eb36c8f4c614d0cb28962f29165a6cb",
+          "message": "Bump Azure.Storage.Blobs from 12.30.1 to 12.30.2 (#2426)\n\n---\nupdated-dependencies:\n- dependency-name: Azure.Storage.Blobs\n  dependency-version: 12.30.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: nuget-deps\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-11-24T09:53:06-08:00",
+          "tree_id": "36320401c65c28f637dd70adc97fe52deab598d6",
+          "url": "https://github.com/microsoft/garnet/commit/42580fc77eb36c8f4c614d0cb28962f29165a6cb"
+        },
+        "date": 1795543339015,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Lua.LuaScripts.Script1(Params: Managed,Limit)",
+            "value": 148.69360954420907,
+            "unit": "ns",
+            "range": "± 0.453237971490495"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScripts.Script2(Params: Managed,Limit)",
+            "value": 202.39365847905478,
+            "unit": "ns",
+            "range": "± 0.2065983870277607"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScripts.Script3(Params: Managed,Limit)",
+            "value": 279.7862183707101,
+            "unit": "ns",
+            "range": "± 1.4415589087540577"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScripts.Script4(Params: Managed,Limit)",
+            "value": 322.9307728494917,
+            "unit": "ns",
+            "range": "± 3.3512044892496506"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScripts.Script1(Params: Managed,None)",
+            "value": 159.69749643252447,
+            "unit": "ns",
+            "range": "± 0.31090789996533774"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScripts.Script2(Params: Managed,None)",
+            "value": 187.1458443232945,
+            "unit": "ns",
+            "range": "± 0.6590967764613714"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScripts.Script3(Params: Managed,None)",
+            "value": 287.9806910294753,
+            "unit": "ns",
+            "range": "± 0.4614778845088598"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScripts.Script4(Params: Managed,None)",
+            "value": 337.8144285519918,
+            "unit": "ns",
+            "range": "± 2.230713818501783"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScripts.Script1(Params: Native,None)",
+            "value": 146.08568150263565,
+            "unit": "ns",
+            "range": "± 0.2073561397571006"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScripts.Script2(Params: Native,None)",
+            "value": 182.5622745513916,
+            "unit": "ns",
+            "range": "± 2.006970404435092"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScripts.Script3(Params: Native,None)",
+            "value": 282.1454736269437,
+            "unit": "ns",
+            "range": "± 1.2281781589256444"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScripts.Script4(Params: Native,None)",
+            "value": 319.0555485657283,
+            "unit": "ns",
+            "range": "± 4.004639510552605"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScripts.Script1(Params: Tracked,Limit)",
+            "value": 236.9816640853882,
+            "unit": "ns",
+            "range": "± 1.0726728594766934"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScripts.Script2(Params: Tracked,Limit)",
+            "value": 182.8613523519956,
+            "unit": "ns",
+            "range": "± 0.9731120368882042"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScripts.Script3(Params: Tracked,Limit)",
+            "value": 287.5627828377944,
+            "unit": "ns",
+            "range": "± 2.1077400824400376"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScripts.Script4(Params: Tracked,Limit)",
+            "value": 322.8445531981332,
+            "unit": "ns",
+            "range": "± 3.145330767938366"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScripts.Script1(Params: Tracked,None)",
+            "value": 160.2454253633817,
+            "unit": "ns",
+            "range": "± 0.20129779100920336"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScripts.Script2(Params: Tracked,None)",
+            "value": 197.0876558303833,
+            "unit": "ns",
+            "range": "± 0.9404278992076529"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScripts.Script3(Params: Tracked,None)",
+            "value": 288.99457562764485,
+            "unit": "ns",
+            "range": "± 1.211473984882971"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaScripts.Script4(Params: Tracked,None)",
+            "value": 322.18909788131714,
+            "unit": "ns",
+            "range": "± 5.922799497787207"
           }
         ]
       }
