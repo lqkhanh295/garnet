@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795542995147,
+  "lastUpdate": 1795543004549,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -777219,54 +777219,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "kmontrose@microsoft.com",
-            "name": "kevin-montrose",
-            "username": "kevin-montrose"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "6f39d29e515f384b2eb51eca3eb93d3f6f552631",
-          "message": "bump version to 2.2.6 (#2352)",
-          "timestamp": "2026-11-04T12:55:24-05:00",
-          "tree_id": "6b86c721d03eea10ae6c0c83380c2c612f7bb01a",
-          "url": "https://github.com/microsoft/garnet/commit/6f39d29e515f384b2eb51eca3eb93d3f6f552631"
-        },
-        "date": 1793815194417,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Cluster.ClusterMigrate.Get(Params: None)",
-            "value": 28464.83537175105,
-            "unit": "ns",
-            "range": "± 277.06121258421996"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterMigrate.Set(Params: None)",
-            "value": 31974.189445944394,
-            "unit": "ns",
-            "range": "± 650.2725914504725"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterMigrate.MGet(Params: None)",
-            "value": 23454.67592976888,
-            "unit": "ns",
-            "range": "± 207.1906788474831"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterMigrate.MSet(Params: None)",
-            "value": 26508.60422261556,
-            "unit": "ns",
-            "range": "± 377.0586641606115"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "49699333+dependabot[bot]@users.noreply.github.com",
             "name": "dependabot[bot]",
             "username": "dependabot[bot]"
@@ -779613,6 +779565,54 @@ window.BENCHMARK_DATA = {
             "value": 22573.538155110677,
             "unit": "ns",
             "range": "± 87.79405952951645"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "42580fc77eb36c8f4c614d0cb28962f29165a6cb",
+          "message": "Bump Azure.Storage.Blobs from 12.30.1 to 12.30.2 (#2426)\n\n---\nupdated-dependencies:\n- dependency-name: Azure.Storage.Blobs\n  dependency-version: 12.30.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: nuget-deps\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-11-24T09:53:06-08:00",
+          "tree_id": "36320401c65c28f637dd70adc97fe52deab598d6",
+          "url": "https://github.com/microsoft/garnet/commit/42580fc77eb36c8f4c614d0cb28962f29165a6cb"
+        },
+        "date": 1795542992847,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Cluster.ClusterMigrate.Get(Params: None)",
+            "value": 19758.097724405925,
+            "unit": "ns",
+            "range": "± 13.436949215954776"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterMigrate.Set(Params: None)",
+            "value": 21714.078636169434,
+            "unit": "ns",
+            "range": "± 19.58160667665436"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterMigrate.MGet(Params: None)",
+            "value": 16117.78530883789,
+            "unit": "ns",
+            "range": "± 13.95321708349538"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterMigrate.MSet(Params: None)",
+            "value": 18002.43581214318,
+            "unit": "ns",
+            "range": "± 31.255676647458827"
           }
         ]
       }
