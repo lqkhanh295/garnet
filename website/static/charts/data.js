@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795543506838,
+  "lastUpdate": 1795543520389,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -767617,198 +767617,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "kmontrose@microsoft.com",
-            "name": "kevin-montrose",
-            "username": "kevin-montrose"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "6f39d29e515f384b2eb51eca3eb93d3f6f552631",
-          "message": "bump version to 2.2.6 (#2352)",
-          "timestamp": "2026-11-04T12:55:24-05:00",
-          "tree_id": "6b86c721d03eea10ae6c0c83380c2c612f7bb01a",
-          "url": "https://github.com/microsoft/garnet/commit/6f39d29e515f384b2eb51eca3eb93d3f6f552631"
-        },
-        "date": 1793815757256,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetCommand(Params: AAD)",
-            "value": 74545.68426106771,
-            "unit": "ns",
-            "range": "± 260.5528957826851"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonSetCommand(Params: AAD)",
-            "value": 88183.65235188803,
-            "unit": "ns",
-            "range": "± 698.9036205089725"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetDeepPath(Params: AAD)",
-            "value": 105650.92858886719,
-            "unit": "ns",
-            "range": "± 184.7043591494941"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetArrayPath(Params: AAD)",
-            "value": 215740.32925180288,
-            "unit": "ns",
-            "range": "± 455.4878915408506"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetArrayElementsPath(Params: AAD)",
-            "value": 3690.9598271687823,
-            "unit": "ns",
-            "range": "± 7.8905578145779875"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetFilterPath(Params: AAD)",
-            "value": 235443.68393179087,
-            "unit": "ns",
-            "range": "± 210.38347740579036"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetRecursive(Params: AAD)",
-            "value": 4518102.754206731,
-            "unit": "ns",
-            "range": "± 9028.63763954094"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetCommand(Params: ACL)",
-            "value": 71843.70232340494,
-            "unit": "ns",
-            "range": "± 222.35229752235168"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonSetCommand(Params: ACL)",
-            "value": 86817.38742501395,
-            "unit": "ns",
-            "range": "± 291.90038344687736"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetDeepPath(Params: ACL)",
-            "value": 99423.27467564175,
-            "unit": "ns",
-            "range": "± 272.2214288809088"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetArrayPath(Params: ACL)",
-            "value": 212446.1775716146,
-            "unit": "ns",
-            "range": "± 628.927359591239"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetArrayElementsPath(Params: ACL)",
-            "value": 3710.515965325492,
-            "unit": "ns",
-            "range": "± 15.576574580902081"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetFilterPath(Params: ACL)",
-            "value": 229274.10932268415,
-            "unit": "ns",
-            "range": "± 323.1668975984106"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetRecursive(Params: ACL)",
-            "value": 4722951.027083334,
-            "unit": "ns",
-            "range": "± 7286.299321446591"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetCommand(Params: AOF)",
-            "value": 72959.77960205078,
-            "unit": "ns",
-            "range": "± 124.11764206495242"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonSetCommand(Params: AOF)",
-            "value": 102451.30867222378,
-            "unit": "ns",
-            "range": "± 448.9464705003946"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetDeepPath(Params: AOF)",
-            "value": 101030.5876546224,
-            "unit": "ns",
-            "range": "± 315.0331814069149"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetArrayPath(Params: AOF)",
-            "value": 214865.46756417412,
-            "unit": "ns",
-            "range": "± 316.2278147099687"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetArrayElementsPath(Params: AOF)",
-            "value": 3800.387421199254,
-            "unit": "ns",
-            "range": "± 8.076496075828532"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetFilterPath(Params: AOF)",
-            "value": 224189.2603102464,
-            "unit": "ns",
-            "range": "± 601.2594095334896"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetRecursive(Params: AOF)",
-            "value": 4594440.589583334,
-            "unit": "ns",
-            "range": "± 10043.294225523903"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetCommand(Params: None)",
-            "value": 72954.46033732097,
-            "unit": "ns",
-            "range": "± 53.784737797182224"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonSetCommand(Params: None)",
-            "value": 93991.42845865885,
-            "unit": "ns",
-            "range": "± 552.0244379324126"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetDeepPath(Params: None)",
-            "value": 107066.72134835379,
-            "unit": "ns",
-            "range": "± 257.9986437423136"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetArrayPath(Params: None)",
-            "value": 219847.87768554688,
-            "unit": "ns",
-            "range": "± 423.6438662998887"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetArrayElementsPath(Params: None)",
-            "value": 3673.157071685791,
-            "unit": "ns",
-            "range": "± 8.455292049822525"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetFilterPath(Params: None)",
-            "value": 228578.30759840744,
-            "unit": "ns",
-            "range": "± 672.8985222836316"
-          },
-          {
-            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetRecursive(Params: None)",
-            "value": 4613732.417708334,
-            "unit": "ns",
-            "range": "± 12726.018506585226"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "49699333+dependabot[bot]@users.noreply.github.com",
             "name": "dependabot[bot]",
             "username": "dependabot[bot]"
@@ -777211,6 +777019,198 @@ window.BENCHMARK_DATA = {
             "value": 3240366.376652644,
             "unit": "ns",
             "range": "± 13086.038805262553"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "42580fc77eb36c8f4c614d0cb28962f29165a6cb",
+          "message": "Bump Azure.Storage.Blobs from 12.30.1 to 12.30.2 (#2426)\n\n---\nupdated-dependencies:\n- dependency-name: Azure.Storage.Blobs\n  dependency-version: 12.30.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: nuget-deps\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-11-24T09:53:06-08:00",
+          "tree_id": "36320401c65c28f637dd70adc97fe52deab598d6",
+          "url": "https://github.com/microsoft/garnet/commit/42580fc77eb36c8f4c614d0cb28962f29165a6cb"
+        },
+        "date": 1795543515381,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetCommand(Params: AAD)",
+            "value": 45525.85987636021,
+            "unit": "ns",
+            "range": "± 569.6742194627128"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonSetCommand(Params: AAD)",
+            "value": 53433.28233555385,
+            "unit": "ns",
+            "range": "± 747.8106627791782"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetDeepPath(Params: AAD)",
+            "value": 59914.99562726702,
+            "unit": "ns",
+            "range": "± 668.4577869083522"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetArrayPath(Params: AAD)",
+            "value": 113884.816599528,
+            "unit": "ns",
+            "range": "± 2931.770525067884"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetArrayElementsPath(Params: AAD)",
+            "value": 2001.025611604963,
+            "unit": "ns",
+            "range": "± 5.198205594054274"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetFilterPath(Params: AAD)",
+            "value": 123748.4600423177,
+            "unit": "ns",
+            "range": "± 2213.383198157257"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetRecursive(Params: AAD)",
+            "value": 2550200.3986672796,
+            "unit": "ns",
+            "range": "± 52160.50879597103"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetCommand(Params: ACL)",
+            "value": 41740.6724994366,
+            "unit": "ns",
+            "range": "± 331.0243300752607"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonSetCommand(Params: ACL)",
+            "value": 53075.9505474384,
+            "unit": "ns",
+            "range": "± 699.0966184709781"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetDeepPath(Params: ACL)",
+            "value": 59582.07801600865,
+            "unit": "ns",
+            "range": "± 791.1858066261468"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetArrayPath(Params: ACL)",
+            "value": 113124.17524601863,
+            "unit": "ns",
+            "range": "± 1270.2672492837514"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetArrayElementsPath(Params: ACL)",
+            "value": 2008.2545949300131,
+            "unit": "ns",
+            "range": "± 18.43803007435543"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetFilterPath(Params: ACL)",
+            "value": 120657.04349190848,
+            "unit": "ns",
+            "range": "± 1102.4329890126069"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetRecursive(Params: ACL)",
+            "value": 2448987.098828125,
+            "unit": "ns",
+            "range": "± 34123.824059202736"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetCommand(Params: AOF)",
+            "value": 43468.7184366862,
+            "unit": "ns",
+            "range": "± 772.840162126652"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonSetCommand(Params: AOF)",
+            "value": 57292.165067545575,
+            "unit": "ns",
+            "range": "± 886.5478304833159"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetDeepPath(Params: AOF)",
+            "value": 57086.708142961776,
+            "unit": "ns",
+            "range": "± 680.4529478351274"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetArrayPath(Params: AOF)",
+            "value": 110431.88355364118,
+            "unit": "ns",
+            "range": "± 1555.4575670902211"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetArrayElementsPath(Params: AOF)",
+            "value": 1953.9753766377767,
+            "unit": "ns",
+            "range": "± 20.427724472042154"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetFilterPath(Params: AOF)",
+            "value": 120276.13886006673,
+            "unit": "ns",
+            "range": "± 3083.9738774850375"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetRecursive(Params: AOF)",
+            "value": 2461701.730919471,
+            "unit": "ns",
+            "range": "± 23341.322708054424"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetCommand(Params: None)",
+            "value": 43614.53942871094,
+            "unit": "ns",
+            "range": "± 659.0827982268594"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonSetCommand(Params: None)",
+            "value": 49621.91603440505,
+            "unit": "ns",
+            "range": "± 690.364724199691"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetDeepPath(Params: None)",
+            "value": 57885.28944498698,
+            "unit": "ns",
+            "range": "± 857.2878768746414"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetArrayPath(Params: None)",
+            "value": 112237.37046595982,
+            "unit": "ns",
+            "range": "± 1517.8460228643194"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetArrayElementsPath(Params: None)",
+            "value": 1944.0189873831612,
+            "unit": "ns",
+            "range": "± 30.025673625075274"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetFilterPath(Params: None)",
+            "value": 121299.24854278564,
+            "unit": "ns",
+            "range": "± 2283.7551820431627"
+          },
+          {
+            "name": "BDN.benchmark.Operations.JsonOperations.ModuleJsonGetRecursive(Params: None)",
+            "value": 2424847.681770833,
+            "unit": "ns",
+            "range": "± 45133.35152713472"
           }
         ]
       }
