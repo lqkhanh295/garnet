@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795550349090,
+  "lastUpdate": 1795550388615,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -779631,120 +779631,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "b498f6e2342a2233ed4d794a716af42bb6ffbd97",
-          "message": "Fix slot migration when Vector Set preview disabled (#2353)\n\n* failing test for migrating slots when vector set preview is disabled\n\n* fix for slot migration when vector set preview disabled",
-          "timestamp": "2026-11-04T15:41:30-05:00",
-          "tree_id": "d078fa8dd57e28973658b8f26cfdc130a7d4c3c0",
-          "url": "https://github.com/microsoft/garnet/commit/b498f6e2342a2233ed4d794a716af42bb6ffbd97"
-        },
-        "date": 1793825367430,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: AOF)",
-            "value": 9200.693403946725,
-            "unit": "ns",
-            "range": "± 195.73254309136271"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: AOF)",
-            "value": 15955.492475509644,
-            "unit": "ns",
-            "range": "± 458.3816487626009"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: AOF)",
-            "value": 6475.082975769043,
-            "unit": "ns",
-            "range": "± 88.44225956560098"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: AOF)",
-            "value": 12922.029743418974,
-            "unit": "ns",
-            "range": "± 261.0700885710556"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: AOF)",
-            "value": 74466.212663923,
-            "unit": "ns",
-            "range": "± 1729.7279727701637"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: DSV)",
-            "value": 7001.305796573037,
-            "unit": "ns",
-            "range": "± 153.61713118176624"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: DSV)",
-            "value": 7450.923396301269,
-            "unit": "ns",
-            "range": "± 79.61751789808969"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: DSV)",
-            "value": 6433.795556109884,
-            "unit": "ns",
-            "range": "± 162.54558898494625"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: DSV)",
-            "value": 6822.12973619544,
-            "unit": "ns",
-            "range": "± 172.29216054201737"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: DSV)",
-            "value": 55665.16965593611,
-            "unit": "ns",
-            "range": "± 899.3763472860597"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: None)",
-            "value": 9686.637448120116,
-            "unit": "ns",
-            "range": "± 210.94554028041483"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: None)",
-            "value": 10118.72952609592,
-            "unit": "ns",
-            "range": "± 208.0709238140607"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: None)",
-            "value": 6735.244708633423,
-            "unit": "ns",
-            "range": "± 148.38642978445947"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: None)",
-            "value": 7492.223301280628,
-            "unit": "ns",
-            "range": "± 178.24472928553388"
-          },
-          {
-            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: None)",
-            "value": 62434.93456420898,
-            "unit": "ns",
-            "range": "± 1424.835400230293"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "kmontrose@microsoft.com",
-            "name": "kevin-montrose",
-            "username": "kevin-montrose"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "58e2f900050db0b7fb792cc97edd4affa22ef6cc",
           "message": "only incldue Garnet.Diagnostic reference in .csproj projects (#2355)",
           "timestamp": "2026-11-04T16:31:13-05:00",
@@ -785315,6 +785201,120 @@ window.BENCHMARK_DATA = {
             "value": 80321.99444110577,
             "unit": "ns",
             "range": "± 274.48206114850797"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "ff769f86e0ca316e7308d14682ac4e648c1de05c",
+          "message": "Build(deps): Bump dotnet-sdk (#2424)\n\nBumps the dotnet-deps group with 1 update: [dotnet-sdk](https://github.com/dotnet/sdk).\n\n\nUpdates `dotnet-sdk` from 10.0.403 to 10.0.404\n- [Release notes](https://github.com/dotnet/sdk/releases)\n- [Commits](https://github.com/dotnet/sdk/compare/v10.0.403...v10.0.404)\n\n---\nupdated-dependencies:\n- dependency-name: dotnet-sdk\n  dependency-version: 10.0.404\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: dotnet-deps\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: Vasileios Zois <96085550+vazois@users.noreply.github.com>",
+          "timestamp": "2026-11-24T11:52:34-08:00",
+          "tree_id": "11571a06775819a1acc1d5a7c639fe02cb93cbff",
+          "url": "https://github.com/microsoft/garnet/commit/ff769f86e0ca316e7308d14682ac4e648c1de05c"
+        },
+        "date": 1795550374757,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: AOF)",
+            "value": 12470.45009765625,
+            "unit": "ns",
+            "range": "± 47.8541050592789"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: AOF)",
+            "value": 21478.86287513146,
+            "unit": "ns",
+            "range": "± 55.54747477182309"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: AOF)",
+            "value": 8879.8417769212,
+            "unit": "ns",
+            "range": "± 17.32908118936335"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: AOF)",
+            "value": 17923.441196695963,
+            "unit": "ns",
+            "range": "± 117.95986205016672"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: AOF)",
+            "value": 95092.95631626675,
+            "unit": "ns",
+            "range": "± 325.14481501525825"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: DSV)",
+            "value": 9341.911120096842,
+            "unit": "ns",
+            "range": "± 15.181369128851937"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: DSV)",
+            "value": 10410.198345729283,
+            "unit": "ns",
+            "range": "± 22.085819534961008"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: DSV)",
+            "value": 8355.812764485678,
+            "unit": "ns",
+            "range": "± 3.3354120866563473"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: DSV)",
+            "value": 9623.845626831055,
+            "unit": "ns",
+            "range": "± 9.58523124082058"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: DSV)",
+            "value": 72752.68475811298,
+            "unit": "ns",
+            "range": "± 109.29128207765376"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Get(Params: None)",
+            "value": 12354.836566925049,
+            "unit": "ns",
+            "range": "± 9.177300207662471"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.Set(Params: None)",
+            "value": 13969.914452870687,
+            "unit": "ns",
+            "range": "± 111.37927437368788"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MGet(Params: None)",
+            "value": 9482.053847092848,
+            "unit": "ns",
+            "range": "± 21.114479902868407"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.MSet(Params: None)",
+            "value": 10711.1500579834,
+            "unit": "ns",
+            "range": "± 58.82714355192251"
+          },
+          {
+            "name": "BDN.benchmark.Cluster.ClusterOperations.CTXNSET(Params: None)",
+            "value": 79639.86716871995,
+            "unit": "ns",
+            "range": "± 79.35715185186525"
           }
         ]
       }
