@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795550388615,
+  "lastUpdate": 1795550400552,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -800043,90 +800043,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "b498f6e2342a2233ed4d794a716af42bb6ffbd97",
-          "message": "Fix slot migration when Vector Set preview disabled (#2353)\n\n* failing test for migrating slots when vector set preview is disabled\n\n* fix for slot migration when vector set preview disabled",
-          "timestamp": "2026-11-04T15:41:30-05:00",
-          "tree_id": "d078fa8dd57e28973658b8f26cfdc130a7d4c3c0",
-          "url": "https://github.com/microsoft/garnet/commit/b498f6e2342a2233ed4d794a716af42bb6ffbd97"
-        },
-        "date": 1793825324374,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.SetNx(Params: None)",
-            "value": 200.17141955239433,
-            "unit": "ns",
-            "range": "± 0.9163987931200184"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.SetXx(Params: None)",
-            "value": 207.15957788320688,
-            "unit": "ns",
-            "range": "± 2.0477642064128383"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.Increment(Params: None)",
-            "value": 192.89238611857095,
-            "unit": "ns",
-            "range": "± 1.5081455336164546"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.Decrement(Params: None)",
-            "value": 198.72909863789877,
-            "unit": "ns",
-            "range": "± 1.187354063930311"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.IncrementBy(Params: None)",
-            "value": 224.52887535095215,
-            "unit": "ns",
-            "range": "± 2.130725004762373"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.DecrementBy(Params: None)",
-            "value": 240.40033488438047,
-            "unit": "ns",
-            "range": "± 7.05221903473363"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.GetFound(Params: None)",
-            "value": 148.18733096122742,
-            "unit": "ns",
-            "range": "± 5.08877440522871"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.GetNotFound(Params: None)",
-            "value": 119.25075213114421,
-            "unit": "ns",
-            "range": "± 0.7435795325349827"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.Set(Params: None)",
-            "value": 154.0413999557495,
-            "unit": "ns",
-            "range": "± 1.4265764724252181"
-          },
-          {
-            "name": "BDN.benchmark.Network.RawStringOperations.SetEx(Params: None)",
-            "value": 195.086038907369,
-            "unit": "ns",
-            "range": "± 1.8490230072181675"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "kmontrose@microsoft.com",
-            "name": "kevin-montrose",
-            "username": "kevin-montrose"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "58e2f900050db0b7fb792cc97edd4affa22ef6cc",
           "message": "only incldue Garnet.Diagnostic reference in .csproj projects (#2355)",
           "timestamp": "2026-11-04T16:31:13-05:00",
@@ -804227,6 +804143,90 @@ window.BENCHMARK_DATA = {
             "value": 275.5931091308594,
             "unit": "ns",
             "range": "± 3.617558433398255"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "ff769f86e0ca316e7308d14682ac4e648c1de05c",
+          "message": "Build(deps): Bump dotnet-sdk (#2424)\n\nBumps the dotnet-deps group with 1 update: [dotnet-sdk](https://github.com/dotnet/sdk).\n\n\nUpdates `dotnet-sdk` from 10.0.403 to 10.0.404\n- [Release notes](https://github.com/dotnet/sdk/releases)\n- [Commits](https://github.com/dotnet/sdk/compare/v10.0.403...v10.0.404)\n\n---\nupdated-dependencies:\n- dependency-name: dotnet-sdk\n  dependency-version: 10.0.404\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: dotnet-deps\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: Vasileios Zois <96085550+vazois@users.noreply.github.com>",
+          "timestamp": "2026-11-24T11:52:34-08:00",
+          "tree_id": "11571a06775819a1acc1d5a7c639fe02cb93cbff",
+          "url": "https://github.com/microsoft/garnet/commit/ff769f86e0ca316e7308d14682ac4e648c1de05c"
+        },
+        "date": 1795550379808,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.SetNx(Params: None)",
+            "value": 252.6360579899379,
+            "unit": "ns",
+            "range": "± 1.4470663503584513"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.SetXx(Params: None)",
+            "value": 281.07264200846356,
+            "unit": "ns",
+            "range": "± 3.667349021722303"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.Increment(Params: None)",
+            "value": 244.54366048177084,
+            "unit": "ns",
+            "range": "± 2.2680350400387854"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.Decrement(Params: None)",
+            "value": 239.43664687020438,
+            "unit": "ns",
+            "range": "± 1.440520780318003"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.IncrementBy(Params: None)",
+            "value": 294.3280283610026,
+            "unit": "ns",
+            "range": "± 1.6251658848655453"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.DecrementBy(Params: None)",
+            "value": 289.9175064904349,
+            "unit": "ns",
+            "range": "± 3.689520072795762"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.GetFound(Params: None)",
+            "value": 166.6030934878758,
+            "unit": "ns",
+            "range": "± 1.4989241221377614"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.GetNotFound(Params: None)",
+            "value": 129.02720891512357,
+            "unit": "ns",
+            "range": "± 0.9595726064389388"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.Set(Params: None)",
+            "value": 164.5162534713745,
+            "unit": "ns",
+            "range": "± 2.8456548340863215"
+          },
+          {
+            "name": "BDN.benchmark.Network.RawStringOperations.SetEx(Params: None)",
+            "value": 238.1631374359131,
+            "unit": "ns",
+            "range": "± 3.0883749813354973"
           }
         ]
       }
