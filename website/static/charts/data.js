@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795545471519,
+  "lastUpdate": 1795545481685,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -701291,210 +701291,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "49699333+dependabot[bot]@users.noreply.github.com",
-            "name": "dependabot[bot]",
-            "username": "dependabot[bot]"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "0aaaee988da9b52a10702cc7c76e9bd9aa4e6bc5",
-          "message": "Build(deps): Bump docker/login-action (#2348)\n\nBumps the github-actions group with 1 update: [docker/login-action](https://github.com/docker/login-action).\n\n\nUpdates `docker/login-action` from 4.6.0 to 4.7.0\n- [Release notes](https://github.com/docker/login-action/releases)\n- [Commits](https://github.com/docker/login-action/compare/dbcb813823bdd20940b903addbd779551569679f...81c6f93d4bc991e510b342a00b419b3bb4efc5c6)\n\n---\nupdated-dependencies:\n- dependency-name: docker/login-action\n  dependency-version: 4.7.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n  dependency-group: github-actions\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
-          "timestamp": "2026-11-04T12:14:59-08:00",
-          "tree_id": "3158325e7d99e776fa871337578872c8d7c34ca6",
-          "url": "https://github.com/microsoft/garnet/commit/0aaaee988da9b52a10702cc7c76e9bd9aa4e6bc5"
-        },
-        "date": 1793823476455,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ResetParametersSmall(Params: Managed,Limit)",
-            "value": 3605.6428571428573,
-            "unit": "ns",
-            "range": "± 815.0829823037877"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ResetParametersLarge(Params: Managed,Limit)",
-            "value": 4918.46875,
-            "unit": "ns",
-            "range": "± 1073.0171083457299"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ConstructSmall(Params: Managed,Limit)",
-            "value": 210795.34343434343,
-            "unit": "ns",
-            "range": "± 29645.750734557954"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ConstructLarge(Params: Managed,Limit)",
-            "value": 233868.59523809524,
-            "unit": "ns",
-            "range": "± 4490.238912405017"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.CompileForSessionSmall(Params: Managed,Limit)",
-            "value": 15081.20430107527,
-            "unit": "ns",
-            "range": "± 2936.2654873419083"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.CompileForSessionLarge(Params: Managed,Limit)",
-            "value": 85020.20212765958,
-            "unit": "ns",
-            "range": "± 12647.443293485481"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ResetParametersSmall(Params: Managed,None)",
-            "value": 4988.017241379311,
-            "unit": "ns",
-            "range": "± 137.58649764775382"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ResetParametersLarge(Params: Managed,None)",
-            "value": 4290.2525773195875,
-            "unit": "ns",
-            "range": "± 985.5267947368707"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ConstructSmall(Params: Managed,None)",
-            "value": 233837.61616161617,
-            "unit": "ns",
-            "range": "± 35331.223682057396"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ConstructLarge(Params: Managed,None)",
-            "value": 249891.58333333334,
-            "unit": "ns",
-            "range": "± 27136.014357566124"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.CompileForSessionSmall(Params: Managed,None)",
-            "value": 16086.1875,
-            "unit": "ns",
-            "range": "± 2841.68262353394"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.CompileForSessionLarge(Params: Managed,None)",
-            "value": 81640.94117647059,
-            "unit": "ns",
-            "range": "± 2637.1232856481442"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ResetParametersSmall(Params: Native,None)",
-            "value": 3110.0666666666666,
-            "unit": "ns",
-            "range": "± 381.85357508996657"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ResetParametersLarge(Params: Native,None)",
-            "value": 5190.275,
-            "unit": "ns",
-            "range": "± 194.7060884960609"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ConstructSmall(Params: Native,None)",
-            "value": 196196.01111111112,
-            "unit": "ns",
-            "range": "± 15237.303049759568"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ConstructLarge(Params: Native,None)",
-            "value": 194875.59595959596,
-            "unit": "ns",
-            "range": "± 14781.137660172277"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.CompileForSessionSmall(Params: Native,None)",
-            "value": 14213.055555555555,
-            "unit": "ns",
-            "range": "± 296.95344697982983"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.CompileForSessionLarge(Params: Native,None)",
-            "value": 87076.52040816327,
-            "unit": "ns",
-            "range": "± 13726.103255363438"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ResetParametersSmall(Params: Tracked,Limit)",
-            "value": 4841.628205128205,
-            "unit": "ns",
-            "range": "± 177.67077470292"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ResetParametersLarge(Params: Tracked,Limit)",
-            "value": 2572.3260869565215,
-            "unit": "ns",
-            "range": "± 63.34440649332895"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ConstructSmall(Params: Tracked,Limit)",
-            "value": 304440.67721518985,
-            "unit": "ns",
-            "range": "± 19288.481512164588"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ConstructLarge(Params: Tracked,Limit)",
-            "value": 287315.8333333333,
-            "unit": "ns",
-            "range": "± 2653.8882909056406"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.CompileForSessionSmall(Params: Tracked,Limit)",
-            "value": 17030.521276595744,
-            "unit": "ns",
-            "range": "± 2978.8712229606876"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.CompileForSessionLarge(Params: Tracked,Limit)",
-            "value": 74482.5,
-            "unit": "ns",
-            "range": "± 1159.5198719010093"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ResetParametersSmall(Params: Tracked,None)",
-            "value": 2854.4894736842107,
-            "unit": "ns",
-            "range": "± 374.89809948091346"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ResetParametersLarge(Params: Tracked,None)",
-            "value": 5182,
-            "unit": "ns",
-            "range": "± 187.90721545917714"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ConstructSmall(Params: Tracked,None)",
-            "value": 307129.09210526315,
-            "unit": "ns",
-            "range": "± 15647.946733189528"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ConstructLarge(Params: Tracked,None)",
-            "value": 303930.35507246375,
-            "unit": "ns",
-            "range": "± 13524.910591501108"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.CompileForSessionSmall(Params: Tracked,None)",
-            "value": 19384.815789473683,
-            "unit": "ns",
-            "range": "± 2339.335399634281"
-          },
-          {
-            "name": "BDN.benchmark.Lua.LuaRunnerOperations.CompileForSessionLarge(Params: Tracked,None)",
-            "value": 91088.53608247422,
-            "unit": "ns",
-            "range": "± 15934.36406406885"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "kmontrose@microsoft.com",
             "name": "kevin-montrose",
             "username": "kevin-montrose"
@@ -711485,6 +711281,210 @@ window.BENCHMARK_DATA = {
             "value": 62285.68,
             "unit": "ns",
             "range": "± 1666.6816762657468"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "73db9ba207e66179903733374add1b62521ed87d",
+          "message": "Bump Azure.Storage.Blobs and Microsoft.Extensions.TimeProvider.Testing (#2425)\n\nBumps Azure.Storage.Blobs from 12.30.1 to 12.30.2\nBumps Microsoft.Extensions.TimeProvider.Testing from 11.0.0 to 11.0.1\n\n---\nupdated-dependencies:\n- dependency-name: Azure.Storage.Blobs\n  dependency-version: 12.30.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: nuget-deps\n- dependency-name: Microsoft.Extensions.TimeProvider.Testing\n  dependency-version: 11.0.1\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: nuget-deps\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: Vasileios Zois <96085550+vazois@users.noreply.github.com>",
+          "timestamp": "2026-11-24T10:34:06-08:00",
+          "tree_id": "adfa1197bdff518808beb41f54ca3bfa128b2904",
+          "url": "https://github.com/microsoft/garnet/commit/73db9ba207e66179903733374add1b62521ed87d"
+        },
+        "date": 1795545447116,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ResetParametersSmall(Params: Managed,Limit)",
+            "value": 2029.1818181818182,
+            "unit": "ns",
+            "range": "± 65.95095457300758"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ResetParametersLarge(Params: Managed,Limit)",
+            "value": 2973.1111111111113,
+            "unit": "ns",
+            "range": "± 87.88030904559176"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ConstructSmall(Params: Managed,Limit)",
+            "value": 242844.46153846153,
+            "unit": "ns",
+            "range": "± 2502.111229055196"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ConstructLarge(Params: Managed,Limit)",
+            "value": 259830.08695652173,
+            "unit": "ns",
+            "range": "± 6554.08224566979"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.CompileForSessionSmall(Params: Managed,Limit)",
+            "value": 14282.333333333334,
+            "unit": "ns",
+            "range": "± 148.64988354784498"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.CompileForSessionLarge(Params: Managed,Limit)",
+            "value": 81172.48717948717,
+            "unit": "ns",
+            "range": "± 4944.979799161895"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ResetParametersSmall(Params: Managed,None)",
+            "value": 2756.7727272727275,
+            "unit": "ns",
+            "range": "± 95.46179626140787"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ResetParametersLarge(Params: Managed,None)",
+            "value": 2115.7,
+            "unit": "ns",
+            "range": "± 53.0234307691073"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ConstructSmall(Params: Managed,None)",
+            "value": 271766.2368421053,
+            "unit": "ns",
+            "range": "± 5816.706731878302"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ConstructLarge(Params: Managed,None)",
+            "value": 265016,
+            "unit": "ns",
+            "range": "± 2296.188739470849"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.CompileForSessionSmall(Params: Managed,None)",
+            "value": 11836.857142857143,
+            "unit": "ns",
+            "range": "± 206.5652652098333"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.CompileForSessionLarge(Params: Managed,None)",
+            "value": 74284.54545454546,
+            "unit": "ns",
+            "range": "± 1770.439459226968"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ResetParametersSmall(Params: Native,None)",
+            "value": 2678.09595959596,
+            "unit": "ns",
+            "range": "± 341.0919416177547"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ResetParametersLarge(Params: Native,None)",
+            "value": 2154.233333333333,
+            "unit": "ns",
+            "range": "± 42.319307762814475"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ConstructSmall(Params: Native,None)",
+            "value": 164010.07692307694,
+            "unit": "ns",
+            "range": "± 1845.9898637108158"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ConstructLarge(Params: Native,None)",
+            "value": 163590.77272727274,
+            "unit": "ns",
+            "range": "± 2520.4921275288807"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.CompileForSessionSmall(Params: Native,None)",
+            "value": 11211.115384615385,
+            "unit": "ns",
+            "range": "± 119.68816320027811"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.CompileForSessionLarge(Params: Native,None)",
+            "value": 69650.94736842105,
+            "unit": "ns",
+            "range": "± 1498.285370892868"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ResetParametersSmall(Params: Tracked,Limit)",
+            "value": 2999.686046511628,
+            "unit": "ns",
+            "range": "± 118.86632263937214"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ResetParametersLarge(Params: Tracked,Limit)",
+            "value": 2655.3020833333335,
+            "unit": "ns",
+            "range": "± 413.5280330290526"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ConstructSmall(Params: Tracked,Limit)",
+            "value": 283020.31147540984,
+            "unit": "ns",
+            "range": "± 12640.472255867899"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ConstructLarge(Params: Tracked,Limit)",
+            "value": 278604.075,
+            "unit": "ns",
+            "range": "± 9723.932356891952"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.CompileForSessionSmall(Params: Tracked,Limit)",
+            "value": 15998.566666666668,
+            "unit": "ns",
+            "range": "± 286.49195118753005"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.CompileForSessionLarge(Params: Tracked,Limit)",
+            "value": 76621.75,
+            "unit": "ns",
+            "range": "± 8860.778984595847"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ResetParametersSmall(Params: Tracked,None)",
+            "value": 2485.878787878788,
+            "unit": "ns",
+            "range": "± 444.4565650532388"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ResetParametersLarge(Params: Tracked,None)",
+            "value": 2947.3939393939395,
+            "unit": "ns",
+            "range": "± 100.10867201257449"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ConstructSmall(Params: Tracked,None)",
+            "value": 291356.41011235956,
+            "unit": "ns",
+            "range": "± 35562.86996664577"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.ConstructLarge(Params: Tracked,None)",
+            "value": 325263.11,
+            "unit": "ns",
+            "range": "± 57626.62830055918"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.CompileForSessionSmall(Params: Tracked,None)",
+            "value": 15916.555555555555,
+            "unit": "ns",
+            "range": "± 341.84090248883194"
+          },
+          {
+            "name": "BDN.benchmark.Lua.LuaRunnerOperations.CompileForSessionLarge(Params: Tracked,None)",
+            "value": 76673.21428571429,
+            "unit": "ns",
+            "range": "± 16079.208732679359"
           }
         ]
       }
