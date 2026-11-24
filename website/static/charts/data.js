@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795545783256,
+  "lastUpdate": 1795545808926,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -791629,126 +791629,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "email": "49699333+dependabot[bot]@users.noreply.github.com",
-            "name": "dependabot[bot]",
-            "username": "dependabot[bot]"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "0aaaee988da9b52a10702cc7c76e9bd9aa4e6bc5",
-          "message": "Build(deps): Bump docker/login-action (#2348)\n\nBumps the github-actions group with 1 update: [docker/login-action](https://github.com/docker/login-action).\n\n\nUpdates `docker/login-action` from 4.6.0 to 4.7.0\n- [Release notes](https://github.com/docker/login-action/releases)\n- [Commits](https://github.com/docker/login-action/compare/dbcb813823bdd20940b903addbd779551569679f...81c6f93d4bc991e510b342a00b419b3bb4efc5c6)\n\n---\nupdated-dependencies:\n- dependency-name: docker/login-action\n  dependency-version: 4.7.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n  dependency-group: github-actions\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
-          "timestamp": "2026-11-04T12:14:59-08:00",
-          "tree_id": "3158325e7d99e776fa871337578872c8d7c34ca6",
-          "url": "https://github.com/microsoft/garnet/commit/0aaaee988da9b52a10702cc7c76e9bd9aa4e6bc5"
-        },
-        "date": 1793823724460,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: AAD)",
-            "value": 17679.99857506385,
-            "unit": "ns",
-            "range": "± 51.32927983325408"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: AAD)",
-            "value": 61531.349782307945,
-            "unit": "ns",
-            "range": "± 73.04630839682044"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: AAD)",
-            "value": 69119.39751258263,
-            "unit": "ns",
-            "range": "± 208.41238551992438"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: AAD)",
-            "value": 42978.34968261719,
-            "unit": "ns",
-            "range": "± 39.91437757779997"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: ACL)",
-            "value": 18068.68959749662,
-            "unit": "ns",
-            "range": "± 25.614013244525623"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: ACL)",
-            "value": 63201.90285644531,
-            "unit": "ns",
-            "range": "± 133.75020775212406"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: ACL)",
-            "value": 72462.44088979867,
-            "unit": "ns",
-            "range": "± 42.50068278895396"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: ACL)",
-            "value": 46865.66238911947,
-            "unit": "ns",
-            "range": "± 30.338462902874415"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: AOF)",
-            "value": 17314.12962458684,
-            "unit": "ns",
-            "range": "± 10.363393901257307"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: AOF)",
-            "value": 68850.20134277343,
-            "unit": "ns",
-            "range": "± 252.17655048131945"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: AOF)",
-            "value": 87044.07753208706,
-            "unit": "ns",
-            "range": "± 185.21238622770795"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: AOF)",
-            "value": 81678.6508601262,
-            "unit": "ns",
-            "range": "± 461.34055768267126"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: None)",
-            "value": 17919.3212315486,
-            "unit": "ns",
-            "range": "± 11.841563227471969"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: None)",
-            "value": 60754.15827723912,
-            "unit": "ns",
-            "range": "± 67.0750882172498"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: None)",
-            "value": 69391.66732788086,
-            "unit": "ns",
-            "range": "± 51.00985462593302"
-          },
-          {
-            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: None)",
-            "value": 43998.297520955406,
-            "unit": "ns",
-            "range": "± 14.040524384070395"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "email": "kmontrose@microsoft.com",
             "name": "kevin-montrose",
             "username": "kevin-montrose"
@@ -797623,6 +797503,126 @@ window.BENCHMARK_DATA = {
             "value": 58637.08774820963,
             "unit": "ns",
             "range": "± 395.9551334082092"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "73db9ba207e66179903733374add1b62521ed87d",
+          "message": "Bump Azure.Storage.Blobs and Microsoft.Extensions.TimeProvider.Testing (#2425)\n\nBumps Azure.Storage.Blobs from 12.30.1 to 12.30.2\nBumps Microsoft.Extensions.TimeProvider.Testing from 11.0.0 to 11.0.1\n\n---\nupdated-dependencies:\n- dependency-name: Azure.Storage.Blobs\n  dependency-version: 12.30.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: nuget-deps\n- dependency-name: Microsoft.Extensions.TimeProvider.Testing\n  dependency-version: 11.0.1\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: nuget-deps\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: Vasileios Zois <96085550+vazois@users.noreply.github.com>",
+          "timestamp": "2026-11-24T10:34:06-08:00",
+          "tree_id": "adfa1197bdff518808beb41f54ca3bfa128b2904",
+          "url": "https://github.com/microsoft/garnet/commit/73db9ba207e66179903733374add1b62521ed87d"
+        },
+        "date": 1795545796221,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: AAD)",
+            "value": 25138.358575003487,
+            "unit": "ns",
+            "range": "± 55.27315975724893"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: AAD)",
+            "value": 91745.31483677456,
+            "unit": "ns",
+            "range": "± 425.59271951566177"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: AAD)",
+            "value": 97895.3199556791,
+            "unit": "ns",
+            "range": "± 107.37603193825281"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: AAD)",
+            "value": 58743.001319298375,
+            "unit": "ns",
+            "range": "± 66.30563741743391"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: ACL)",
+            "value": 27160.29678126744,
+            "unit": "ns",
+            "range": "± 160.50593819730972"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: ACL)",
+            "value": 91800.62805175781,
+            "unit": "ns",
+            "range": "± 305.70746660300455"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: ACL)",
+            "value": 95469.58171386718,
+            "unit": "ns",
+            "range": "± 478.0601428592413"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: ACL)",
+            "value": 57987.18621826172,
+            "unit": "ns",
+            "range": "± 410.1255968396095"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: AOF)",
+            "value": 26145.597024100167,
+            "unit": "ns",
+            "range": "± 145.26738391417408"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: AOF)",
+            "value": 104076.57224121093,
+            "unit": "ns",
+            "range": "± 499.96770868478643"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: AOF)",
+            "value": 111268.99427897135,
+            "unit": "ns",
+            "range": "± 824.2962193484814"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: AOF)",
+            "value": 101191.62818196615,
+            "unit": "ns",
+            "range": "± 715.8085751851165"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomRawStringCommand(Params: None)",
+            "value": 26777.912895789512,
+            "unit": "ns",
+            "range": "± 61.276478660677306"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomObjectCommand(Params: None)",
+            "value": 92452.11845515325,
+            "unit": "ns",
+            "range": "± 213.6973696940226"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomTransaction(Params: None)",
+            "value": 94111.63130696614,
+            "unit": "ns",
+            "range": "± 618.1974991542411"
+          },
+          {
+            "name": "BDN.benchmark.Operations.CustomOperations.CustomProcedure(Params: None)",
+            "value": 58453.98724161784,
+            "unit": "ns",
+            "range": "± 231.04318647952476"
           }
         ]
       }
