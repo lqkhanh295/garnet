@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795551298259,
+  "lastUpdate": 1795551309598,
   "repoUrl": "https://github.com/microsoft/garnet",
   "entries": {
     "Benchmark": [],
@@ -1048177,270 +1048177,6 @@ window.BENCHMARK_DATA = {
             "username": "web-flow"
           },
           "distinct": true,
-          "id": "b498f6e2342a2233ed4d794a716af42bb6ffbd97",
-          "message": "Fix slot migration when Vector Set preview disabled (#2353)\n\n* failing test for migrating slots when vector set preview is disabled\n\n* fix for slot migration when vector set preview disabled",
-          "timestamp": "2026-11-04T15:41:30-05:00",
-          "tree_id": "d078fa8dd57e28973658b8f26cfdc130a7d4c3c0",
-          "url": "https://github.com/microsoft/garnet/commit/b498f6e2342a2233ed4d794a716af42bb6ffbd97"
-        },
-        "date": 1793825857748,
-        "tool": "benchmarkdotnet",
-        "benches": [
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetNx(Params: AAD)",
-            "value": 44058.70424804687,
-            "unit": "ns",
-            "range": "± 734.8276607772368"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetXx(Params: AAD)",
-            "value": 64377.07115071615,
-            "unit": "ns",
-            "range": "± 898.0449618750811"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Increment(Params: AAD)",
-            "value": 61132.844858805336,
-            "unit": "ns",
-            "range": "± 1225.9111117686805"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Decrement(Params: AAD)",
-            "value": 61707.63956996373,
-            "unit": "ns",
-            "range": "± 787.2152528828586"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.IncrementBy(Params: AAD)",
-            "value": 66410.51708112445,
-            "unit": "ns",
-            "range": "± 922.4315259300491"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.DecrementBy(Params: AAD)",
-            "value": 67405.9219923753,
-            "unit": "ns",
-            "range": "± 813.8618766638009"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetNx(Params: ACL)",
-            "value": 42593.484818522134,
-            "unit": "ns",
-            "range": "± 760.4328196676482"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetXx(Params: ACL)",
-            "value": 66569.50234375,
-            "unit": "ns",
-            "range": "± 1736.356923805617"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Increment(Params: ACL)",
-            "value": 60327.62094116211,
-            "unit": "ns",
-            "range": "± 1181.815153227599"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Decrement(Params: ACL)",
-            "value": 62598.66919576711,
-            "unit": "ns",
-            "range": "± 1801.0452877193272"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.IncrementBy(Params: ACL)",
-            "value": 70848.64383233762,
-            "unit": "ns",
-            "range": "± 2891.9752652238903"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.DecrementBy(Params: ACL)",
-            "value": 67274.27791137695,
-            "unit": "ns",
-            "range": "± 1396.0580731133773"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetNx(Params: AOF)",
-            "value": 40914.532727050784,
-            "unit": "ns",
-            "range": "± 636.9496968274963"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetXx(Params: AOF)",
-            "value": 72256.74479166667,
-            "unit": "ns",
-            "range": "± 675.8532261721192"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Increment(Params: AOF)",
-            "value": 71415.44497026716,
-            "unit": "ns",
-            "range": "± 2911.2682192212706"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Decrement(Params: AOF)",
-            "value": 74127.55132717556,
-            "unit": "ns",
-            "range": "± 2460.458706953436"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.IncrementBy(Params: AOF)",
-            "value": 74662.09112839472,
-            "unit": "ns",
-            "range": "± 1726.0134435074503"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.DecrementBy(Params: AOF)",
-            "value": 79602.21825493706,
-            "unit": "ns",
-            "range": "± 1659.5933405811409"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetNx(Params: None)",
-            "value": 41477.337745079625,
-            "unit": "ns",
-            "range": "± 305.2360310910802"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetXx(Params: None)",
-            "value": 64990.13142903646,
-            "unit": "ns",
-            "range": "± 842.4646355527142"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Increment(Params: None)",
-            "value": 60721.48958858367,
-            "unit": "ns",
-            "range": "± 1800.882104845332"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Decrement(Params: None)",
-            "value": 61338.749947684155,
-            "unit": "ns",
-            "range": "± 976.7289187215581"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.IncrementBy(Params: None)",
-            "value": 66735.14295111762,
-            "unit": "ns",
-            "range": "± 1343.6496897586194"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.DecrementBy(Params: None)",
-            "value": 66376.2435139974,
-            "unit": "ns",
-            "range": "± 1073.7035750763084"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.GetFound(Params: AAD)",
-            "value": 30283.53289794922,
-            "unit": "ns",
-            "range": "± 582.6048897571927"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.GetNotFound(Params: AAD)",
-            "value": 5291.380235460069,
-            "unit": "ns",
-            "range": "± 103.46822596863635"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.GetFound(Params: ACL)",
-            "value": 30569.471958414713,
-            "unit": "ns",
-            "range": "± 449.2382288930935"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.GetNotFound(Params: ACL)",
-            "value": 5192.18595123291,
-            "unit": "ns",
-            "range": "± 151.16839883862266"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.GetFound(Params: AOF)",
-            "value": 31113.46091570173,
-            "unit": "ns",
-            "range": "± 239.94311404399946"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.GetNotFound(Params: AOF)",
-            "value": 5320.04497273763,
-            "unit": "ns",
-            "range": "± 24.23240731258619"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.GetFound(Params: None)",
-            "value": 31435.546571858726,
-            "unit": "ns",
-            "range": "± 128.24292868741554"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.GetNotFound(Params: None)",
-            "value": 5495.6037592206685,
-            "unit": "ns",
-            "range": "± 25.625853728396258"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Set(Params: AAD)",
-            "value": 17647.644388834637,
-            "unit": "ns",
-            "range": "± 129.92918764958955"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetEx(Params: AAD)",
-            "value": 23779.39755526456,
-            "unit": "ns",
-            "range": "± 568.4456303687359"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Set(Params: ACL)",
-            "value": 17544.619758019082,
-            "unit": "ns",
-            "range": "± 76.3853819343203"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetEx(Params: ACL)",
-            "value": 22815.139463152205,
-            "unit": "ns",
-            "range": "± 341.8537675386798"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Set(Params: AOF)",
-            "value": 23003.206467692056,
-            "unit": "ns",
-            "range": "± 306.88028802108033"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetEx(Params: AOF)",
-            "value": 29353.438284067008,
-            "unit": "ns",
-            "range": "± 125.61328294735326"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Set(Params: None)",
-            "value": 17530.081556047713,
-            "unit": "ns",
-            "range": "± 72.07363681636521"
-          },
-          {
-            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetEx(Params: None)",
-            "value": 23102.104372297013,
-            "unit": "ns",
-            "range": "± 126.15033354538753"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "kmontrose@microsoft.com",
-            "name": "kevin-montrose",
-            "username": "kevin-montrose"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
           "id": "58e2f900050db0b7fb792cc97edd4affa22ef6cc",
           "message": "only incldue Garnet.Diagnostic reference in .csproj projects (#2355)",
           "timestamp": "2026-11-04T16:31:13-05:00",
@@ -1061361,6 +1061097,270 @@ window.BENCHMARK_DATA = {
             "value": 39027.58022054037,
             "unit": "ns",
             "range": "± 52.3406817628081"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "ff769f86e0ca316e7308d14682ac4e648c1de05c",
+          "message": "Build(deps): Bump dotnet-sdk (#2424)\n\nBumps the dotnet-deps group with 1 update: [dotnet-sdk](https://github.com/dotnet/sdk).\n\n\nUpdates `dotnet-sdk` from 10.0.403 to 10.0.404\n- [Release notes](https://github.com/dotnet/sdk/releases)\n- [Commits](https://github.com/dotnet/sdk/compare/v10.0.403...v10.0.404)\n\n---\nupdated-dependencies:\n- dependency-name: dotnet-sdk\n  dependency-version: 10.0.404\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: dotnet-deps\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: Vasileios Zois <96085550+vazois@users.noreply.github.com>",
+          "timestamp": "2026-11-24T11:52:34-08:00",
+          "tree_id": "11571a06775819a1acc1d5a7c639fe02cb93cbff",
+          "url": "https://github.com/microsoft/garnet/commit/ff769f86e0ca316e7308d14682ac4e648c1de05c"
+        },
+        "date": 1795551294392,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetNx(Params: AAD)",
+            "value": 42046.569135393416,
+            "unit": "ns",
+            "range": "± 566.5969446566072"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetXx(Params: AAD)",
+            "value": 62140.73440987723,
+            "unit": "ns",
+            "range": "± 2468.284858080965"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Increment(Params: AAD)",
+            "value": 59262.595052083336,
+            "unit": "ns",
+            "range": "± 805.6738111572449"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Decrement(Params: AAD)",
+            "value": 59605.30031738281,
+            "unit": "ns",
+            "range": "± 1089.5190269480104"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.IncrementBy(Params: AAD)",
+            "value": 65801.47985432943,
+            "unit": "ns",
+            "range": "± 1188.4377537193466"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.DecrementBy(Params: AAD)",
+            "value": 64684.828601074216,
+            "unit": "ns",
+            "range": "± 1926.6413145600386"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetNx(Params: ACL)",
+            "value": 42174.855025227866,
+            "unit": "ns",
+            "range": "± 547.2595969367396"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetXx(Params: ACL)",
+            "value": 64053.59516113281,
+            "unit": "ns",
+            "range": "± 1707.6680427321273"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Increment(Params: ACL)",
+            "value": 60253.42270914713,
+            "unit": "ns",
+            "range": "± 1073.4651380006135"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Decrement(Params: ACL)",
+            "value": 60019.67458597819,
+            "unit": "ns",
+            "range": "± 544.7919098902591"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.IncrementBy(Params: ACL)",
+            "value": 63043.328688401445,
+            "unit": "ns",
+            "range": "± 730.2293604638403"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.DecrementBy(Params: ACL)",
+            "value": 65689.61456298828,
+            "unit": "ns",
+            "range": "± 922.9995641380942"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetNx(Params: AOF)",
+            "value": 43148.59012545072,
+            "unit": "ns",
+            "range": "± 538.1059151923166"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetXx(Params: AOF)",
+            "value": 87920.19788478575,
+            "unit": "ns",
+            "range": "± 6731.51661598841"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Increment(Params: AOF)",
+            "value": 85474.10111083984,
+            "unit": "ns",
+            "range": "± 1931.5656114134742"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Decrement(Params: AOF)",
+            "value": 69577.42420654297,
+            "unit": "ns",
+            "range": "± 1575.4662836115076"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.IncrementBy(Params: AOF)",
+            "value": 78909.5743762207,
+            "unit": "ns",
+            "range": "± 6170.165964632448"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.DecrementBy(Params: AOF)",
+            "value": 71187.33299817536,
+            "unit": "ns",
+            "range": "± 1565.8077398859893"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetNx(Params: None)",
+            "value": 42301.8524617513,
+            "unit": "ns",
+            "range": "± 575.6522603880309"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetXx(Params: None)",
+            "value": 61271.29537831182,
+            "unit": "ns",
+            "range": "± 1492.7354625005896"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Increment(Params: None)",
+            "value": 60198.19413248698,
+            "unit": "ns",
+            "range": "± 2350.8932580191463"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Decrement(Params: None)",
+            "value": 61332.81044479896,
+            "unit": "ns",
+            "range": "± 2680.454311871588"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.IncrementBy(Params: None)",
+            "value": 64935.194967518684,
+            "unit": "ns",
+            "range": "± 2477.8406889369166"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.DecrementBy(Params: None)",
+            "value": 66204.79662122224,
+            "unit": "ns",
+            "range": "± 2224.1126519417307"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.GetFound(Params: AAD)",
+            "value": 30350.307344709123,
+            "unit": "ns",
+            "range": "± 266.0363493809457"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.GetNotFound(Params: AAD)",
+            "value": 5384.745004926409,
+            "unit": "ns",
+            "range": "± 65.72509271973286"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.GetFound(Params: ACL)",
+            "value": 31672.600138346355,
+            "unit": "ns",
+            "range": "± 661.0793387132418"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.GetNotFound(Params: ACL)",
+            "value": 5211.796104431152,
+            "unit": "ns",
+            "range": "± 55.48704868526712"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.GetFound(Params: AOF)",
+            "value": 30572.247440592448,
+            "unit": "ns",
+            "range": "± 526.5502080014501"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.GetNotFound(Params: AOF)",
+            "value": 5367.859777178083,
+            "unit": "ns",
+            "range": "± 33.83424328901521"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.GetFound(Params: None)",
+            "value": 31090.377253941126,
+            "unit": "ns",
+            "range": "± 399.7585489410305"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.GetNotFound(Params: None)",
+            "value": 5260.226043156215,
+            "unit": "ns",
+            "range": "± 84.70553623013687"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Set(Params: AAD)",
+            "value": 17638.95301920573,
+            "unit": "ns",
+            "range": "± 209.55901929934"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetEx(Params: AAD)",
+            "value": 21821.308455403647,
+            "unit": "ns",
+            "range": "± 374.18888846266026"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Set(Params: ACL)",
+            "value": 16615.124413123496,
+            "unit": "ns",
+            "range": "± 223.74013025035066"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetEx(Params: ACL)",
+            "value": 23043.79112126277,
+            "unit": "ns",
+            "range": "± 804.7580062236888"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Set(Params: AOF)",
+            "value": 22059.23948616817,
+            "unit": "ns",
+            "range": "± 643.6481625045733"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetEx(Params: AOF)",
+            "value": 32689.298916015625,
+            "unit": "ns",
+            "range": "± 2818.4639791113427"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.Set(Params: None)",
+            "value": 19683.482182589443,
+            "unit": "ns",
+            "range": "± 1078.6076105964216"
+          },
+          {
+            "name": "BDN.benchmark.Operations.LTM.RawStringOperations.SetEx(Params: None)",
+            "value": 26362.464140930177,
+            "unit": "ns",
+            "range": "± 2138.043849724713"
           }
         ]
       }
